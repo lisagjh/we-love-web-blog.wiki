@@ -5,6 +5,9 @@ Welcome to the we-love-web-blog wiki!
 <br class="Apple-interchange-newline">
 Hier bewaar ik de aantekeningen van de welovewebs van semester twee!
 
+# [Live Site
+](https://we-love-web.netlify.app/)
+
 ## built with
 
 this blog is built with:
