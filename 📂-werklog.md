@@ -10,10 +10,13 @@ Ik heb zelf een begin gemaakt, maar besloten om voor nu een template te gebruike
 
 #### get started:
 
+om te beginnen met dit template, gebruik je dit command in de terminal: 
+
 ```
 npm create astro@latest -- --template eliancodes/brutal
 ```
 
+Daarna beantwoord je de vragen die gesteld worden en ben je klaar om te beginnen! Happy coding :)
 
 ## tutorial
 
