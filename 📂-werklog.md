@@ -20,11 +20,7 @@ Daarna beantwoord je de vragen die gesteld worden en ben je klaar om te beginnen
 
 ## tutorial
 
-Ik heb [deze tutorial](https://docs.astro.build/en/tutorial/0-introduction/) van Astro gevolgd om te beginnen
-
-### <slot />
-
-The ``<slot />``allows you to inject (or “slot in”) child content written between opening and closing <Component></Component> tags to any Component.astro file.
+Ik heb [deze tutorial](https://docs.astro.build/en/tutorial/0-introduction/) van Astro gevolgd om te beginnen. Hier word alles stap voor stap uitgelegd, en staan links naar bronnen met meer uitleg. Super handig!
 
 
 
