@@ -5,6 +5,14 @@ Welcome to the we-love-web-blog wiki!
 <br class="Apple-interchange-newline">
 Hier bewaar ik de aantekeningen van de welovewebs van semester twee!
 
+## built with
+
+this blog is built with:
+* Astro
+  * [this astro template](https://astro.build/themes/details/brutal/)
+* UnoCSS
+
+
 ## TODO
 
 - [ ] column met favoriete insta/linkedin/newsletters over frontend development toevoegen
