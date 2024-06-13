@@ -5,3 +5,8 @@ Nu ik veel te gefrustreerd ben door mn sprint 12 project, besloten om even met i
 ### tutorial
 
 Ik heb [deze tutorial](https://docs.astro.build/en/tutorial/0-introduction/) van Astro gevolgd om te beginnen
+
+### <slot />
+
+The ``<slot />``allows you to inject (or “slot in”) child content written between opening and closing <Component></Component> tags to any Component.astro file.
+
